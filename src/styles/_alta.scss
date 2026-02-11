@@ -1,0 +1,139 @@
+@use 'mixins' as *;
+
+.alta {
+    margin-bottom: 64px;
+
+    &__box {
+        position: relative;
+
+        &:hover .arrow-btn {
+            &:not(.hidden) {
+                opacity: 1;
+            }
+        }
+    }
+
+    .arrow-btn {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 50px;
+        background-color: black;
+        border: none;
+        cursor: pointer;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 1;
+        transform: translateX(0);
+        transition: all 1s ease 0.2s;
+
+        svg {
+            height: 120px;
+            width: 24px;
+            border-radius: 8px;
+            border: none;
+            color: rgba(255, 255, 255, 0.7);
+            background-color: rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+        }
+
+        &:hover {
+            svg {
+                background-color: rgba(255, 255, 255, 0.2);
+            }
+        }
+
+        &.hidden {
+            opacity: 0 !important;
+            pointer-events: none;
+            cursor: default;
+            transition: opacity 400ms ease-in-out;
+        }
+
+    }
+
+    .arrow-left {
+        left: 0;
+
+        svg {
+            transform: rotate(180deg);
+        }
+
+        &:hover svg {
+            transform: rotate(180deg);
+        }
+
+        &.hidden {
+            transform: translateX(-20px);
+        }
+    }
+
+    .arrow-right {
+        right: 0;
+
+        &.hidden {
+            transform: translateX(20px);
+        }
+    }
+
+
+    &__lista {
+        display: flex;
+        gap: 20px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        padding: 20px 0 50px 0;
+
+        &:-webkit-scrollbar {
+            display: none;
+        }
+
+
+        &__item {
+            position: relative;
+            min-width: 240px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            display: flex;
+            align-items: flex-end;
+
+            &:hover {
+                transform: scale(1.05);
+                z-index: 10;
+            }
+
+            img {
+                width: 200px;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 4px;
+                margin-left: 30px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            }
+        }
+    }
+
+    .rank__svg {
+        position: absolute;
+        left: -5px;
+        bottom: -25px;
+        width: 100px;
+        height: 200px;
+        pointer-events: none;
+        overflow: visible;
+
+        &__numero {
+            font-size: 120px;
+            font-family: 'Arial Black', sans-serif;
+            font-weight: 900;
+            fill: #000;
+            stroke: #f7f0f0d7;
+            stroke-width: 3px;
+            text-anchor: middle;
+        }
+
+    }
+}

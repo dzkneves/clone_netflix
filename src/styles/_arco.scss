@@ -1,0 +1,24 @@
+.netflix-arco {
+    position: relative;
+    width: 100%;
+    height: 70px;
+    margin-top: -50px;
+    z-index: 5;
+    overflow: hidden;
+
+    &__corpo {
+        width: 110%;
+        height: 100%;
+        position: absolute;
+        left: -5%;
+        top: 0;
+        border-radius: 50% 50% 0 0;
+        padding-top: 4px;
+        background-image:
+            radial-gradient(farthest-side at 50% 0%, rgba(64, 47, 107, 0.8) 0%, rgba(0, 0, 0, 1) 80%),
+            linear-gradient(to right, #14233a, #e50914, #14233a);
+        background-clip: content-box, border-box;
+        background-repeat: no-repeat;
+        background-color: #000;
+    }
+}

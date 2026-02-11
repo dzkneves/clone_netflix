@@ -1,0 +1,48 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+.footer {
+    padding-bottom: 96px;
+    @include text-normal();
+    color: rgba(255, 255, 255, 0.7);
+
+    &__telefone {
+        margin-top: 36px;
+        padding: 3px;
+    }
+
+    &__links {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 36px;
+        padding: 3px;
+
+
+        &__item {
+            margin-top: 12px;
+
+            a {
+                color: $corTextoSecundario;
+                font-size: 14px;
+            }
+        }
+    }
+
+    &__idioma {
+        margin-top: 36px;
+    }
+
+    &__netflix-brasil {
+        margin-top: 36px;
+        @include text-normal(14px);
+        color: inherit;
+        font-weight: 400;
+    }
+
+    &__protecao {
+        margin-top: 36px;
+        @include text-normal(13px);
+        color: inherit;
+        font-weight: 400;
+    }
+}

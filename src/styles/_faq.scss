@@ -1,0 +1,58 @@
+@use 'variaveis' as *;
+
+.faq {
+    margin-bottom: 64px;
+    &__perguntas {
+        margin-top: 16px;
+
+        &__item {
+            margin-bottom: 8px;
+            background-color: rgb(45, 45, 45);
+
+            &__pergunta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 24px;
+                border-bottom: 1px solid $corDeFundo;
+                cursor: pointer;
+
+                svg {
+                    pointer-events: none;
+                }
+            }
+
+            &__resposta {
+                height: 0;
+                overflow: hidden;
+                padding: 0 24px;
+                transition: height, .25s ease;
+            }
+
+            &--is-open {
+                margin-bottom: 8px;
+                background-color: rgb(45, 45, 45);
+
+                .faq__perguntas__item__pergunta {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    padding: 24px;
+                    border-bottom: 1px solid $corDeFundo;
+                    cursor: pointer;
+
+                    .svg {
+                        transform: rotate(-45deg);
+                        pointer-events: none;
+                    }
+                }
+
+                .faq__perguntas__item__resposta {
+                    height: auto;
+                    transition: height, .25s ease;
+                    padding: 24px
+                }
+            }
+        }
+    }
+}

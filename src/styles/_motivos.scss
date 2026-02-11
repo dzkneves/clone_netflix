@@ -1,0 +1,38 @@
+@use 'variaveis' as *;
+
+.motivos {
+    margin-bottom: 64px;
+    &__content {
+        display: flex;
+        margin-left: -16px;
+
+        &__item {
+            width: 291px;
+            height: 348px;
+            margin: 12px 0 0 16px;
+            background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+            border-radius: 16px;
+            position: relative;
+
+            svg {
+                position: absolute;
+                bottom: 16px;
+                right: 16px;
+            }
+        }
+
+        &__text {
+            max-width: 243px;
+            position: absolute;
+            left: 24px;
+
+            h3 {
+                margin: 24px 0 24px 0;
+            }
+
+            p {
+                color: $corTextoSecundario;
+            }
+        }
+    }
+}

@@ -1,0 +1,16 @@
+@use 'variaveis';
+
+@mixin text($fontSize: 32px) {
+    font-family: 'Netflix Sans', sans-serif;
+    font-size: $fontSize;
+    line-height: $fontSize + 10px;
+    color: variaveis.$corTexto;
+}
+
+@mixin text-normal($fontSize: 16px) {
+    font-family: 'Netflix', sans-serif;
+    font-weight: 100;
+    font-size: $fontSize;
+    line-height: $fontSize + 10px;
+    color: variaveis.$corTexto;
+}
