@@ -6,6 +6,10 @@
     @include text-normal();
     color: rgba(255, 255, 255, 0.7);
 
+    a {
+            color: inherit;
+    }
+
     &__telefone {
         margin-top: 36px;
         padding: 3px;
